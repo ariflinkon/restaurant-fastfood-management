@@ -37,6 +37,11 @@ jobs:
       - if: env.KEYSTORE == ''
         uses: actions/upload-artifact@v4
         with: { name: resto-test-apk, path: ui/android/app/build/outputs/apk/debug/app-debug.apk, if-no-files-found: error }
+      - if: env.KEYSTORE == '' && github.ref_name == github.event.repository.default_branch
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk restaurant-fastfood-test.apk
+          gh release create "test-1.0.$BUILD_NUMBER" restaurant-fastfood-test.apk --prerelease --title "পরীক্ষার APK 1.0.$BUILD_NUMBER" --notes "শুধু পরীক্ষার জন্য। স্বাক্ষর করা অ্যাপ বসানোর আগে এটি ফোন থেকে মুছতে হবে।" --target "$GITHUB_SHA"
+        env: { GH_TOKEN: '${{ github.token }}' }
       - if: env.KEYSTORE != ''
         run: |
           echo "$KEYSTORE" | base64 -d > "$RUNNER_TEMP/store.jks"

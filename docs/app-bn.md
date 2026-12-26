@@ -2,7 +2,7 @@
 
 `ui/`-তে বদল পুশ হলে GitHub Actions-এর **phone app** কাজটি নিজেই অ্যাপ বানায়। নাম, রং ও আইকন অ্যাডমিন প্যানেল থেকে আসে।
 
-- রিপোর Secrets-এ চাবি না থাকলে শুধু পরীক্ষার APK হয়।
+- রিপোর Secrets-এ চাবি না থাকলে শুধু পরীক্ষার APK হয়, সেটি Releases-এ `test-` নামে ওঠে। স্বাক্ষর করা অ্যাপ বসানোর আগে সেটি ফোন থেকে মুছতে হবে।
 - চাবি থাকলে স্বাক্ষর করা APK ও AAB হয়। Actions পেজে **Run workflow** চেপে `release` টিক দিলে তা Releases-এ ওঠে।
 
 দোকানদার অ্যাপ নামান `https://geckox.net/downloads/geckox-resto/android` থেকে। নতুন APK তুলতে অ্যাডমিন প্যানেলে Products, Restaurant & Fast Food, **App releases**-এ যান। প্রতিবার build নম্বর আগেরটার চেয়ে বড় হতে হবে।
