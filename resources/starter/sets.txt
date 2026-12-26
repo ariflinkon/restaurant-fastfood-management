@@ -1,0 +1,8 @@
+# kind of shop | dishes | combo: name=price=dish:size:qty,…
+restaurant | kacchi teheri chickenbiryani bhat dal gorubhuna sonaliroast ruimach naan seekh grill tikka friedrice chowmein chilichicken soup borhani lassi mangojuice softdrink waterbottle milktea firni beguni piyaju chola | চাইনিজ সেট=320=friedrice:0:1,chilichicken:0:1,softdrink:0:1
+fastfood | chickenburger beefburger sandwich chickenfry fries wings pizza pasta friedrice chowmein coldcoffee mangojuice softdrink waterbottle | বার্গার কম্বো=240=chickenburger:0:1,fries:0:1,softdrink:0:1; ফ্যামিলি বাকেট=690=chickenfry:1:1,fries:1:2,softdrink:0:4
+cafe | cappuccino latte americano coldcoffee milktea rongcha sandwich chickenburger fries pasta cakeslice brownie mangojuice lemonade waterbottle | কফি ও কেক=270=cappuccino:0:1,cakeslice:0:1
+biryani | kacchi teheri morog chickenbiryani khichuri sonaliroast borhani firni jorda softdrink waterbottle | কাচ্চি কম্বো=420=kacchi:1:1,borhani:0:1,firni:0:1
+hotel | bhat dal bharta begunbhorta sobji shakbhaji gorubhuna murgijhol ruimach ilishbhaja dimbhuna khichuri paratha naan dimbhaji nehari halim milktea rongcha waterbottle beguni piyaju chola | ভাত-মাছ প্যাকেজ=150=bhat:0:1,ruimach:0:1,dal:0:1
+cart | fuchka chotpoti chickenburger fries chickenfry halim milktea rongcha lemonade softdrink waterbottle | স্ন্যাকস কম্বো=170=fuchka:0:1,fries:0:1,softdrink:0:1
+cloud | kacchi teheri chickenbiryani khichuri friedrice chowmein chilichicken chickenburger chickenfry fries pasta borhani softdrink | অফিস লাঞ্চ=250=friedrice:0:1,chilichicken:0:1

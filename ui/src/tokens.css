@@ -1,0 +1,13 @@
+/* The only place with colours, sizes and spaces. The phone app, the desktop, the kitchen screen and the guest pages all read from here. --main, --accent, --body and --head are set by the admin and the shop. */
+:root {
+  --main: #C62A1B; --accent: #F2B01E; --good: #2B7A4B; --ink: #241614;
+  --ground: #F5F5F5; --card: #FFFFFF; --line: #DEDAD7; --soft: #6A5B57; --hole: #ECE9E7;
+  --main-pale: #FBE7E3; --accent-pale: #FFF3D1; --good-pale: #E2F0E7;
+  --on-main: #FFFFFF; --on-accent: #241614;
+  --body: 'Google Sans'; --head: 'Baloo Da 2';
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px;
+  --r: 6px; --tap: 48px; --side: 236px;
+  --t-small: .875rem; --t-body: 1rem; --t-lead: 1.125rem; --t-title: 1.375rem; --t-big: 1.875rem; --t-huge: 2.75rem;
+}
+:root { font-size: 16px } :root[data-size=small] { font-size: 14.5px } :root[data-size=large] { font-size: 18.5px }
+.dark { --ground: #171010; --card: #FFFFFF; --line: #45332F; --soft: #C9BCB8 }

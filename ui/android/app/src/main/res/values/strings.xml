@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">রেস্টুরেন্ট ও ফাস্টফুড</string>
+    <string name="title_activity_main">রেস্টুরেন্ট ও ফাস্টফুড</string>
+    <string name="package_name">net.geckox.resto</string>
+    <string name="custom_url_scheme">net.geckox.resto</string>
+</resources>

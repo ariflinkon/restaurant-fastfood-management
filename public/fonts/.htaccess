@@ -1,0 +1,5 @@
+# The phone app asks from its own address, so the letters have to be free for it. Their names never change their content.
+<IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+    Header set Cache-Control "public, max-age=31536000, immutable"
+</IfModule>

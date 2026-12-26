@@ -1,0 +1,6 @@
+# key | name | most | options name=price in taka=recipe
+raita | সাথে নিন | 3 | বাড়তি আলু=20=potato 80; বাড়তি সালাদ=20=cucumber 60, onion 15, lemon 0.25; সেদ্ধ ডিম=25=egg 1
+burger | বার্গারে বাড়তি | 4 | এক্সট্রা চিজ=30=slice 1; এক্সট্রা সস=15=burgersauce 20; ডিম=25=egg 1; পেঁয়াজ ছাড়া=0=
+sauce | সস ও ঝাল | 3 | ঝাল কম=0=; নাগা সস=20=chilipowder 3, ketchup 20; এক্সট্রা মেয়ো=20=mayo 25
+cheese | চিজ | 1 | এক্সট্রা চিজ=60=cheese 40
+coffee | কফিতে বাড়তি | 2 | চকলেট সিরাপ=30=cocoa 15; ডাবল শট=50=coffee 16

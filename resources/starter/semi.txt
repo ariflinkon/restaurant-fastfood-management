@@ -1,0 +1,9 @@
+# key | makes | lines
+paste | 1000 | ginger 450, garlic 550, oil 50
+birista | 300 | onion 1000, oil 150
+kebabmince | 1000 | beef 850, cholar 100, egg 1, paste 40, garam 8, chilipowder 8, salt 12
+patty | 10 | beef 1000, onion 80, crumb 60, egg 1, salt 12, garam 5
+dough | 1600 | flour 1000, yeast 10, sugar 20, salt 15, oil 50, milk 100
+naandough | 1600 | flour 1000, yogurt 100, yeast 8, sugar 20, salt 12, oil 40
+burgersauce | 1000 | mayo 700, ketchup 250, garlic 30, chilipowder 5
+batter | 1000 | flour 700, cornflour 250, chilipowder 20, salt 25, garam 5

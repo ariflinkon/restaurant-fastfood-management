@@ -1,0 +1,59 @@
+# key | name | English | group | icon | station | minutes | sizes (name=portion=price in taka) | recipe for portion 1 | extras
+kacchi | কাচ্চি বিরিয়ানি | Kacchi Biryani | বিরিয়ানি ও পোলাও | pot | rice | 5 | হাফ=0.6=290; ফুল=1=480 | basmati 130, mutton 140, potato 80, yogurt 25, ghee 10, oil 15, birista 15, paste 12, garam 3, salt 5 | raita
+teheri | গরুর তেহারি | Beef Tehari | বিরিয়ানি ও পোলাও | pot | rice | 5 | হাফ=0.6=140; ফুল=1=230 | chinigura 140, beef 75, mustardoil 30, onion 40, paste 12, chili 6, garam 2, salt 5 | raita
+morog | মোরগ পোলাও | Morog Polao | বিরিয়ানি ও পোলাও | pot | rice | 5 | হাফ=0.6=190; ফুল=1=310 | chinigura 140, sonali 155, ghee 8, oil 25, yogurt 25, birista 12, paste 12, egg 1, garam 2, salt 5 | raita
+chickenbiryani | চিকেন বিরিয়ানি | Chicken Biryani | বিরিয়ানি ও পোলাও | pot | rice | 5 | হাফ=0.6=130; ফুল=1=200 | chinigura 140, chicken 200, oil 30, yogurt 20, birista 12, paste 12, garam 2, salt 5 | raita
+khichuri | ভুনা খিচুড়ি | Bhuna Khichuri | বিরিয়ানি ও পোলাও | pot | rice | 5 | প্লেট=1=150 | chinigura 90, moong 50, beef 40, oil 25, onion 30, paste 10, turmeric 1, garam 1, salt 5 | 
+borhani | বোরহানি | Borhani | পানীয় | glass | juice | 2 | গ্লাস=1=60; ১ লিটার=4=230 | yogurt 120, borhanimix 4, chili 3, sugar 5, salt 2 | 
+firni | ফিরনি | Firni | মিষ্টি | bowl | juice | 1 | বাটি=1=50 | milk 150, chinigura 12, sugar 20 |
+jorda | জর্দা | Jorda | মিষ্টি | bowl | juice | 1 | বাটি=1=60 | chinigura 40, sugar 35, ghee 6 |
+bhat | সাদা ভাত | Plain Rice | ভাত ও ডাল | plate | rice | 2 | প্লেট=1=20 | rice 110 |
+dal | পাতলা ডাল | Dal | ভাত ও ডাল | bowl | rice | 2 | বাটি=1=20 | masur 30, onion 8, garlic 3, oil 5, turmeric 1, salt 3 |
+bharta | আলু ভর্তা | Potato Mash | ভাত ও ডাল | bowl | rice | 2 | বাটি=1=20 | potato 100, onion 8, chili 3, mustardoil 5, salt 2 |
+begunbhorta | বেগুন ভর্তা | Aubergine Mash | ভাত ও ডাল | bowl | rice | 2 | বাটি=1=30 | aubergine 130, onion 8, chili 3, mustardoil 6, salt 2 | 
+sobji | মিশ্র সবজি | Mixed Vegetables | ভাত ও ডাল | bowl | rice | 2 | বাটি=1=30 | veg 150, oil 10, onion 8, salt 3 |
+shakbhaji | শাক ভাজি | Fried Greens | ভাত ও ডাল | bowl | rice | 2 | বাটি=1=35 | shak 180, oil 8, garlic 4, salt 2 | 
+gorubhuna | গরুর মাংস ভুনা | Beef Bhuna | মাছ ও মাংস | bowl | rice | 3 | হাফ=0.6=150; ফুল=1=240 | beef 105, onion 50, oil 25, paste 12, chilipowder 3, turmeric 1, garam 2, salt 4 | 
+murgijhol | মুরগির ঝোল | Chicken Curry | মাছ ও মাংস | bowl | rice | 3 | পিস=1=110 | chicken 120, potato 50, onion 35, oil 18, paste 10, chilipowder 2, turmeric 1, salt 4 | 
+sonaliroast | সোনালি মুরগির রোস্ট | Chicken Roast | মাছ ও মাংস | drumstick | rice | 4 | পিস=1=190 | sonali 180, yogurt 25, birista 15, ghee 5, oil 20, paste 12, sugar 4, garam 2 | 
+ruimach | রুই মাছ | Rui Fish | মাছ ও মাংস | fish | rice | 3 | পিস=1=140 | rui 105, onion 30, oil 18, turmeric 1, chilipowder 2, coriander 3, salt 3 | 
+ilishbhaja | ইলিশ ভাজা | Fried Hilsa | মাছ ও মাংস | fish | grill | 8 | পিস=1=410 | ilish 85, mustardoil 20, turmeric 1, chilipowder 1, salt 2 | 
+dimbhuna | ডিম ভুনা | Egg Curry | মাছ ও মাংস | egg | rice | 3 | পিস=1=40 | egg 1, onion 20, oil 8, paste 4, salt 1 |
+paratha | পরোটা | Paratha | নাস্তা | bread | grill | 4 | পিস=1=15 | flour 60, oil 8, salt 1 | 
+naan | নান রুটি | Naan | নাস্তা | bread | grill | 5 | প্লেইন=1=20; বাটার=1.1=35 | naandough 110 |
+dimbhaji | ডিম ভাজি | Omelette | নাস্তা | egg | grill | 4 | পিস=1=30 | egg 1, onion 10, chili 2, oil 8, salt 1 |
+halim | হালিম | Haleem | নাস্তা | bowl | rice | 3 | হাফ=0.6=80; ফুল=1=130 | beef 40, cholar 40, moong 25, atta 10, oil 15, birista 10, paste 8, lemon 0.25, garam 2 | 
+nehari | নেহারি | Nehari | নাস্তা | bowl | rice | 3 | বাটি=1=270 | beef 125, onion 25, oil 12, paste 10, flour 8, garam 3 | 
+seekh | শিক কাবাব | Seekh Kebab | কাবাব ও গ্রিল | kebab | grill | 12 | পিস=1=140 | kebabmince 75, oil 6 | 
+grill | গ্রিল চিকেন | Grilled Chicken | কাবাব ও গ্রিল | drumstick | grill | 15 | কোয়ার্টার=1=150; হাফ=2=290; ফুল=4=560 | chicken 200, yogurt 20, paste 12, lemon 0.25, chilipowder 3, oil 10, mayo 15 | sauce
+tikka | চিকেন টিক্কা | Chicken Tikka | কাবাব ও গ্রিল | kebab | grill | 14 | পিস=1=150 | chicken 210, yogurt 20, paste 12, chilipowder 3, garam 2, oil 8 | sauce
+chickenburger | চিকেন বার্গার | Chicken Burger | বার্গার ও স্যান্ডউইচ | burger | fast | 7 | রেগুলার=1=150; ডাবল=1.7=230 | bun 1, fillet 65, batter 25, burgersauce 25, lettuce 10, tomato 15, oil 15 | burger
+beefburger | বিফ বার্গার | Beef Burger | বার্গার ও স্যান্ডউইচ | burger | fast | 8 | রেগুলার=1=240; ডাবল=1.7=390 | bun 1, patty 1, slice 1, burgersauce 25, lettuce 10, tomato 15, onion 8, oil 5 | burger
+sandwich | ক্লাব স্যান্ডউইচ | Club Sandwich | বার্গার ও স্যান্ডউইচ | sandwich | fast | 6 | পিস=1=170 | bread 3, fillet 40, egg 1, mayo 25, lettuce 10, tomato 15, slice 1 | burger
+chickenfry | চিকেন ফ্রাই | Fried Chicken | ফ্রাই | drumstick | fast | 10 | ১ পিস=1=110; ৪ পিস=4=430; ৮ পিস=8=870 | chicken 125, batter 35, oil 35 | sauce
+fries | ফ্রেঞ্চ ফ্রাই | French Fries | ফ্রাই | fries | fast | 5 | রেগুলার=1=80; লার্জ=1.6=120 | potato 170, oil 25, salt 2, ketchup 10 | sauce
+wings | চিকেন উইংস | Chicken Wings | ফ্রাই | drumstick | fast | 9 | ৬ পিস=1=150 | chicken 180, batter 30, oil 30, ketchup 20, chilipowder 3 | sauce
+friedrice | চিকেন ফ্রাইড রাইস | Chicken Fried Rice | চাইনিজ | plate | rice | 9 | ১:১=1=180; ১:২=1.7=300; ১:৩=2.4=420 | chinigura 130, fillet 50, egg 1, carrot 20, capsicum 15, soy 8, oil 20 |
+chowmein | চিকেন চাওমিন | Chicken Chow Mein | চাইনিজ | noodles | rice | 9 | ১:১=1=180; ১:২=1.7=300 | noodles 120, fillet 50, egg 0.5, cabbage 30, carrot 20, soy 10, oil 20 |
+chilichicken | চিকেন চিলি অনিয়ন | Chicken Chili Onion | চাইনিজ | bowl | rice | 10 | ১:১=1=200; ১:৩=2.3=420 | fillet 130, onion 50, capsicum 30, soy 10, cornflour 10, oil 20 |
+soup | থাই স্যুপ | Thai Soup | চাইনিজ | bowl | rice | 9 | ১:১=1=140; ১:৩=2.4=340 | fillet 35, prawn 25, egg 0.5, cornflour 18, ketchup 20, chili 3, lemon 0.25 | 
+pizza | চিকেন পিৎজা | Chicken Pizza | পিৎজা ও পাস্তা | pizza | fast | 15 | ৮ ইঞ্চি=1=350; ১০ ইঞ্চি=1.6=520; ১২ ইঞ্চি=2.2=720 | dough 220, cheese 90, fillet 60, ketchup 40, capsicum 25, onion 20 | cheese
+pasta | চিকেন পাস্তা | Chicken Pasta | পিৎজা ও পাস্তা | noodles | fast | 10 | প্লেট=1=220 | noodles 110, milk 100, cheese 25, fillet 50, butter 8, flour 6 | cheese
+fuchka | ফুচকা | Fuchka | চটপটি ও ফুচকা | plate | fast | 3 | প্লেট=1=60 | fuchka 8, chotpotidal 40, potato 40, tamarind 10, chili 3, egg 0.25 |
+chotpoti | চটপটি | Chotpoti | চটপটি ও ফুচকা | bowl | fast | 3 | প্লেট=1=60 | chotpotidal 70, potato 40, tamarind 10, egg 0.25, onion 8, chili 3 |
+milktea | দুধ চা | Milk Tea | চা ও কফি | tea | juice | 3 | কাপ=1=20 | tea 4, condensed 18, sugar 8 |
+rongcha | রং চা | Red Tea | চা ও কফি | tea | juice | 2 | কাপ=1=10 | tea 3, sugar 8, lemon 0.1 |
+cappuccino | ক্যাপুচিনো | Cappuccino | চা ও কফি | coffee | juice | 4 | রেগুলার=1=160; লার্জ=1.4=210 | coffee 16, milk 150, sugar 6, cup 1 | coffee
+latte | ক্যাফে লাতে | Cafe Latte | চা ও কফি | coffee | juice | 4 | রেগুলার=1=170; লার্জ=1.4=220 | coffee 16, milk 200, sugar 6, cup 1 | coffee
+americano | আমেরিকানো | Americano | চা ও কফি | coffee | juice | 3 | রেগুলার=1=120 | coffee 18, sugar 6, cup 1 | coffee
+coldcoffee | কোল্ড কফি | Cold Coffee | চা ও কফি | glass | juice | 4 | গ্লাস=1=150 | instant 5, milk 180, sugar 20, icecream 40, cocoa 10, ice 80 |
+mangojuice | আমের জুস | Mango Juice | পানীয় | glass | juice | 3 | গ্লাস=1=100 | mango 180, sugar 15, ice 60 |
+lemonade | লেবুর শরবত | Lemonade | পানীয় | glass | juice | 2 | গ্লাস=1=50 | lemon 1, sugar 25, salt 1, ice 60 |
+lassi | লাচ্ছি | Lassi | পানীয় | glass | juice | 3 | গ্লাস=1=80 | yogurt 150, sugar 25, milk 50, ice 50 |
+softdrink | কোমল পানীয় | Soft Drink | পানীয় | bottle | juice | 1 | ২৫০ মিলি=1=30 | soda 1 |
+waterbottle | পানি | Water | পানীয় | bottle | juice | 1 | ৫০০ মিলি=1=20 | water 1 |
+cakeslice | চকলেট কেক | Chocolate Cake | মিষ্টি | cake | juice | 1 | টুকরা=1=160 | cake 1 | 
+brownie | ব্রাউনি ও আইসক্রিম | Brownie with Ice Cream | মিষ্টি | cake | juice | 3 | প্লেট=1=230 | cake 1, icecream 60, cocoa 10 | 
+beguni | বেগুনি | Beguni | ইফতার | plate | fast | 5 | পিস=1=10 | aubergine 25, cholar 12, oil 6 |
+piyaju | পেঁয়াজু | Piyaju | ইফতার | plate | fast | 5 | পিস=1=10 | masur 12, onion 15, chili 1, oil 6 |
+chola | ছোলা ভুনা | Chickpeas | ইফতার | bowl | rice | 2 | বাটি=1=30 | cholar 50, onion 10, oil 6, paste 3 |

@@ -1,0 +1,55 @@
+name: phone app
+# The Android app, for every change in ui/. With the key of the owner in the secrets it is signed for phones and for the store.
+on:
+  push:
+    paths: ['ui/**', '.github/workflows/app.yml']
+  workflow_dispatch:
+    inputs:
+      server: { description: 'Address of the server, such as https://example.com/resto. Empty: the one in ui/.env.app', required: false }
+      release: { description: 'Publish the APK and AAB as a release', type: boolean, default: false }
+permissions:
+  contents: write
+concurrency: { group: 'app-${{ github.ref }}', cancel-in-progress: true }
+env:
+  VITE_BASE: ${{ inputs.server }}
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults: { run: { working-directory: ui } }
+    env:
+      BUILD_NUMBER: ${{ github.run_number }}
+      KEYSTORE: ${{ secrets.ANDROID_KEYSTORE }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24, cache: npm, cache-dependency-path: ui/package-lock.json }
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: 21, cache: gradle }
+      - run: npm ci
+      - name: Name, colour and icon as the super admin saved them
+        run: node brand.mjs "${VITE_BASE:-$(sed -n 's/^VITE_BASE=//p' .env.app)}" || echo "::warning::The server did not answer, so the built-in brand stays."
+      - run: '[ -n "$VITE_BASE" ] || unset VITE_BASE; npm run app -- android'
+      # Without the key of the owner: for trying out only, signed with a key that lives as long as this build.
+      - if: env.KEYSTORE == ''
+        run: ./gradlew --no-daemon assembleDebug
+        working-directory: ui/android
+      - if: env.KEYSTORE == ''
+        uses: actions/upload-artifact@v4
+        with: { name: resto-test-apk, path: ui/android/app/build/outputs/apk/debug/app-debug.apk, if-no-files-found: error }
+      - if: env.KEYSTORE != ''
+        run: |
+          echo "$KEYSTORE" | base64 -d > "$RUNNER_TEMP/store.jks"
+          KEYSTORE_FILE="$RUNNER_TEMP/store.jks" ./gradlew --no-daemon bundleRelease assembleRelease
+          mkdir -p ../out && cp app/build/outputs/apk/release/app-release.apk ../out/restaurant-fastfood.apk && cp app/build/outputs/bundle/release/app-release.aab ../out/restaurant-fastfood.aab
+        working-directory: ui/android
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+      - if: env.KEYSTORE != ''
+        uses: actions/upload-artifact@v4
+        with: { name: resto-signed, path: ui/out/*, if-no-files-found: error }
+      - if: env.KEYSTORE != '' && (inputs.release || github.ref_name == github.event.repository.default_branch)
+        run: gh release create "v1.0.$BUILD_NUMBER" out/* --title "রেস্টুরেন্ট ও ফাস্টফুড 1.0.$BUILD_NUMBER" --notes "Android APK ও AAB" --target "$GITHUB_SHA"
+        env: { GH_TOKEN: '${{ github.token }}' }

@@ -1,0 +1,53 @@
+{
+  "_base-BSOwKZAv.js": {
+    "file": "assets/base-BSOwKZAv.js",
+    "name": "base",
+    "imports": [
+      "src/main.tsx",
+      "node_modules/@aparajita/capacitor-secure-storage/dist/esm/index.js"
+    ]
+  },
+  "node_modules/@aparajita/capacitor-secure-storage/dist/esm/index.js": {
+    "file": "assets/esm-lpuFZ8hY.js",
+    "name": "esm",
+    "src": "node_modules/@aparajita/capacitor-secure-storage/dist/esm/index.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.tsx"
+    ],
+    "dynamicImports": [
+      "node_modules/@aparajita/capacitor-secure-storage/dist/esm/web.js",
+      "node_modules/@aparajita/capacitor-secure-storage/dist/esm/native.js"
+    ]
+  },
+  "node_modules/@aparajita/capacitor-secure-storage/dist/esm/native.js": {
+    "file": "assets/native-BzjNAQPZ.js",
+    "name": "native",
+    "src": "node_modules/@aparajita/capacitor-secure-storage/dist/esm/native.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_base-BSOwKZAv.js"
+    ]
+  },
+  "node_modules/@aparajita/capacitor-secure-storage/dist/esm/web.js": {
+    "file": "assets/web-CbNopXNW.js",
+    "name": "web",
+    "src": "node_modules/@aparajita/capacitor-secure-storage/dist/esm/web.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_base-BSOwKZAv.js"
+    ]
+  },
+  "src/main.tsx": {
+    "file": "assets/main-BGGbzcc2.js",
+    "name": "main",
+    "src": "src/main.tsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "node_modules/@aparajita/capacitor-secure-storage/dist/esm/index.js"
+    ],
+    "css": [
+      "assets/main-C33GPyJx.css"
+    ]
+  }
+}

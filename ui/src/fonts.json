@@ -1,0 +1,269 @@
+{
+ "ranges": {
+  "bengali": "U+0951-0952, U+0964-0965, U+0980-09FE, U+200C-200D, U+20B9, U+25CC",
+  "latin": "U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2010-2027, U+2030-205E, U+20AC, U+2122, U+2190-2193, U+2212, U+2215"
+ },
+ "fonts": {
+  "google": {
+   "name": "Google Sans",
+   "pack": "@fontsource/google-sans",
+   "files": [
+    {
+     "file": "google-sans-bengali-400-normal.woff2",
+     "weight": "400",
+     "set": "bengali"
+    },
+    {
+     "file": "google-sans-bengali-500-normal.woff2",
+     "weight": "500",
+     "set": "bengali"
+    },
+    {
+     "file": "google-sans-bengali-600-normal.woff2",
+     "weight": "600",
+     "set": "bengali"
+    },
+    {
+     "file": "google-sans-bengali-700-normal.woff2",
+     "weight": "700",
+     "set": "bengali"
+    },
+    {
+     "file": "google-sans-latin-400-normal.woff2",
+     "weight": "400",
+     "set": "latin"
+    },
+    {
+     "file": "google-sans-latin-500-normal.woff2",
+     "weight": "500",
+     "set": "latin"
+    },
+    {
+     "file": "google-sans-latin-600-normal.woff2",
+     "weight": "600",
+     "set": "latin"
+    },
+    {
+     "file": "google-sans-latin-700-normal.woff2",
+     "weight": "700",
+     "set": "latin"
+    }
+   ]
+  },
+  "baloo": {
+   "name": "Baloo Da 2",
+   "pack": "@fontsource-variable/baloo-da-2",
+   "files": [
+    {
+     "file": "baloo-da-2-bengali-wght-normal.woff2",
+     "weight": "400 800",
+     "set": "bengali"
+    },
+    {
+     "file": "baloo-da-2-latin-wght-normal.woff2",
+     "weight": "400 800",
+     "set": "latin"
+    }
+   ]
+  },
+  "mina": {
+   "name": "Mina",
+   "pack": "@fontsource/mina",
+   "files": [
+    {
+     "file": "mina-bengali-400-normal.woff2",
+     "weight": "400",
+     "set": "bengali"
+    },
+    {
+     "file": "mina-bengali-700-normal.woff2",
+     "weight": "700",
+     "set": "bengali"
+    },
+    {
+     "file": "mina-latin-400-normal.woff2",
+     "weight": "400",
+     "set": "latin"
+    },
+    {
+     "file": "mina-latin-700-normal.woff2",
+     "weight": "700",
+     "set": "latin"
+    }
+   ]
+  },
+  "serif": {
+   "name": "Noto Serif Bengali",
+   "pack": "@fontsource-variable/noto-serif-bengali",
+   "files": [
+    {
+     "file": "noto-serif-bengali-bengali-wght-normal.woff2",
+     "weight": "100 900",
+     "set": "bengali"
+    },
+    {
+     "file": "noto-serif-bengali-latin-wght-normal.woff2",
+     "weight": "100 900",
+     "set": "latin"
+    }
+   ]
+  },
+  "atma": {
+   "name": "Atma",
+   "pack": "@fontsource/atma",
+   "files": [
+    {
+     "file": "atma-bengali-400-normal.woff2",
+     "weight": "400",
+     "set": "bengali"
+    },
+    {
+     "file": "atma-bengali-500-normal.woff2",
+     "weight": "500",
+     "set": "bengali"
+    },
+    {
+     "file": "atma-bengali-600-normal.woff2",
+     "weight": "600",
+     "set": "bengali"
+    },
+    {
+     "file": "atma-bengali-700-normal.woff2",
+     "weight": "700",
+     "set": "bengali"
+    },
+    {
+     "file": "atma-latin-400-normal.woff2",
+     "weight": "400",
+     "set": "latin"
+    },
+    {
+     "file": "atma-latin-500-normal.woff2",
+     "weight": "500",
+     "set": "latin"
+    },
+    {
+     "file": "atma-latin-600-normal.woff2",
+     "weight": "600",
+     "set": "latin"
+    },
+    {
+     "file": "atma-latin-700-normal.woff2",
+     "weight": "700",
+     "set": "latin"
+    }
+   ]
+  },
+  "tiro": {
+   "name": "Tiro Bangla",
+   "pack": "@fontsource/tiro-bangla",
+   "files": [
+    {
+     "file": "tiro-bangla-bengali-400-normal.woff2",
+     "weight": "400",
+     "set": "bengali"
+    },
+    {
+     "file": "tiro-bangla-latin-400-normal.woff2",
+     "weight": "400",
+     "set": "latin"
+    }
+   ]
+  },
+  "galada": {
+   "name": "Galada",
+   "pack": "@fontsource/galada",
+   "heading": true,
+   "files": [
+    {
+     "file": "galada-bengali-400-normal.woff2",
+     "weight": "400",
+     "set": "bengali"
+    },
+    {
+     "file": "galada-latin-400-normal.woff2",
+     "weight": "400",
+     "set": "latin"
+    }
+   ]
+  },
+  "anek": {
+   "name": "Anek Bangla",
+   "pack": "@fontsource-variable/anek-bangla",
+   "files": [
+    {
+     "file": "anek-bangla-bengali-wght-normal.woff2",
+     "weight": "100 800",
+     "set": "bengali"
+    },
+    {
+     "file": "anek-bangla-latin-wght-normal.woff2",
+     "weight": "100 800",
+     "set": "latin"
+    }
+   ]
+  },
+  "hind": {
+   "name": "Hind Siliguri",
+   "pack": "@fontsource/hind-siliguri",
+   "files": [
+    {
+     "file": "hind-siliguri-bengali-400-normal.woff2",
+     "weight": "400",
+     "set": "bengali"
+    },
+    {
+     "file": "hind-siliguri-bengali-500-normal.woff2",
+     "weight": "500",
+     "set": "bengali"
+    },
+    {
+     "file": "hind-siliguri-bengali-600-normal.woff2",
+     "weight": "600",
+     "set": "bengali"
+    },
+    {
+     "file": "hind-siliguri-bengali-700-normal.woff2",
+     "weight": "700",
+     "set": "bengali"
+    },
+    {
+     "file": "hind-siliguri-latin-400-normal.woff2",
+     "weight": "400",
+     "set": "latin"
+    },
+    {
+     "file": "hind-siliguri-latin-500-normal.woff2",
+     "weight": "500",
+     "set": "latin"
+    },
+    {
+     "file": "hind-siliguri-latin-600-normal.woff2",
+     "weight": "600",
+     "set": "latin"
+    },
+    {
+     "file": "hind-siliguri-latin-700-normal.woff2",
+     "weight": "700",
+     "set": "latin"
+    }
+   ]
+  },
+  "noto": {
+   "name": "Noto Sans Bengali",
+   "pack": "@fontsource-variable/noto-sans-bengali",
+   "files": [
+    {
+     "file": "noto-sans-bengali-bengali-wght-normal.woff2",
+     "weight": "100 900",
+     "set": "bengali"
+    },
+    {
+     "file": "noto-sans-bengali-latin-wght-normal.woff2",
+     "weight": "100 900",
+     "set": "latin"
+    }
+   ]
+  }
+ }
+}
